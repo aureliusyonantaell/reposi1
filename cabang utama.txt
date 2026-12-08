@@ -1,2 +1,3 @@
 ini adalah cabang utama untuk mencoba pull request dan brach
 ini adalahg lanjutan dari cabang utama, hanya mengedit tidak mengubah nama commit
+ini adalah lanjutan dari cabang sebelum sebab ini akan membuat cabang baru
